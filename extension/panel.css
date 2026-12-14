@@ -1,0 +1,28 @@
+:root { color-scheme: light dark; --ink: #1b1a17; --dim: #69655c; --line: #dcd8cd; --page: #fff; --time: #065fd4; --go: #ffd23f; }
+@media (prefers-color-scheme: dark) { :root { --ink: #f1eee6; --dim: #aaa599; --line: #3b3933; --page: #181713; --time: #7db5ff; } }
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; padding: 14px 16px 24px; background: var(--page); color: var(--ink); font: 14px/1.45 system-ui, sans-serif; }
+header { display: flex; align-items: flex-start; gap: 12px; justify-content: space-between; }
+h1 { font-size: 15px; line-height: 1.35; margin: 3px 0; overflow-wrap: anywhere; }
+button, input, select { font: inherit; color: inherit; }
+button { cursor: pointer; background: none; border: 1px solid var(--line); border-radius: 6px; padding: 4px 10px; white-space: nowrap; }
+button:hover { border-color: var(--dim); }
+:focus-visible { outline: 2px solid var(--time); outline-offset: 2px; }
+.primary { background: var(--go); border-color: var(--go); color: #1b1a17; font-weight: 600; padding: 8px 14px; }
+#settings { border-block: 1px solid var(--line); margin: 12px 0; padding: 12px 0; }
+label { display: block; font-weight: 600; margin-bottom: 4px; }
+input, select { width: 100%; padding: 7px 8px; border: 1px solid var(--line); border-radius: 6px; background: var(--page); }
+.help { margin: 4px 0 12px; color: var(--dim); font-size: 12.5px; }
+#settings .primary { margin-top: 12px; }
+a { color: var(--time); }
+#status { color: var(--dim); min-height: 1.45em; margin: 10px 0; overflow-wrap: anywhere; }
+#status.error { color: light-dark(#a3261b, #ff9d92); }
+#comments { list-style: none; margin: 0 0 16px; padding: 0; }
+#comments li { border-top: 1px solid var(--line); padding: 14px 0; }
+#comments p { margin: 0 0 10px; font-size: 16px; overflow-wrap: anywhere; }
+.time { border: 0; padding: 0; color: var(--time); font-variant-numeric: tabular-nums; }
+.time:hover { text-decoration: underline; }
+details { margin-top: 20px; color: var(--dim); font-size: 12.5px; }
+summary { cursor: pointer; }
+pre { white-space: pre-wrap; overflow-wrap: anywhere; font: 12px/1.5 ui-monospace, monospace; }

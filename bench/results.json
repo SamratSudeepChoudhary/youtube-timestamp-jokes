@@ -1,0 +1,501 @@
+{
+  "date": "2026-12-14",
+  "runs": [
+    {
+      "model": "gemini-3.8-flash",
+      "video": "0Bmhjf0rKe8",
+      "title": "Surprised Kitty (Original)",
+      "success": true,
+      "validJsonFirstTry": true,
+      "retried": false,
+      "seconds": 4.581259,
+      "firstTextSeconds": 3.686953666,
+      "usage": {
+        "input": 1718,
+        "output": 125
+      },
+      "costUsd": 0.00175725,
+      "restarts": 0,
+      "comments": [
+        {
+          "timestamp": "00:03",
+          "comment": "Bro freezes mid-stretch like he just remembered he left the stove on."
+        },
+        {
+          "timestamp": "00:08",
+          "comment": "Bro's paws go up like he's surrendering to the tickle police."
+        },
+        {
+          "timestamp": "00:13",
+          "comment": "The brain cells completely disconnect right here."
+        }
+      ],
+      "validationErrors": []
+    },
+    {
+      "model": "gemini-3.5-flash-lite",
+      "video": "0Bmhjf0rKe8",
+      "title": "Surprised Kitty (Original)",
+      "success": true,
+      "validJsonFirstTry": true,
+      "retried": false,
+      "seconds": 3.112709084,
+      "firstTextSeconds": 2.760853459,
+      "usage": {
+        "input": 1718,
+        "output": 113
+      },
+      "costUsd": 0.0007978999999999999,
+      "restarts": 0,
+      "comments": [
+        {
+          "timestamp": "00:00",
+          "comment": "Bro put his paws up like he's being arrested"
+        },
+        {
+          "timestamp": "00:06",
+          "comment": "That little sound it makes is so cute"
+        },
+        {
+          "timestamp": "00:12",
+          "comment": "Little dude is questioning his entire existence"
+        }
+      ],
+      "validationErrors": []
+    },
+    {
+      "model": "gemini-3.8-flash",
+      "video": "jNQXAC9IVRw",
+      "title": "Me at the zoo",
+      "success": true,
+      "validJsonFirstTry": true,
+      "retried": false,
+      "seconds": 4.929267041999999,
+      "firstTextSeconds": 4.040563916999999,
+      "usage": {
+        "input": 1901,
+        "output": 132
+      },
+      "costUsd": 0.00192075,
+      "restarts": 0,
+      "comments": [
+        {
+          "timestamp": "00:03",
+          "comment": "Had to turn around just to make sure they didn't wander off during his intro"
+        },
+        {
+          "timestamp": "00:10",
+          "comment": "Bro paused like he was trying to remember the anatomical word for trunk"
+        },
+        {
+          "timestamp": "00:17",
+          "comment": "18 seconds into YouTube history and he's already out of talking points"
+        }
+      ],
+      "validationErrors": []
+    },
+    {
+      "model": "gemini-3.5-flash-lite",
+      "video": "jNQXAC9IVRw",
+      "title": "Me at the zoo",
+      "success": true,
+      "validJsonFirstTry": true,
+      "retried": false,
+      "seconds": 1.7963867500000015,
+      "firstTextSeconds": 1.5546263340000004,
+      "usage": {
+        "input": 1901,
+        "output": 112
+      },
+      "costUsd": 0.0008502999999999999,
+      "restarts": 0,
+      "comments": [
+        {
+          "timestamp": "00:01",
+          "comment": "Bro looks like he's holding back a sneeze."
+        },
+        {
+          "timestamp": "00:06",
+          "comment": "The profound realization that elephants have trunks."
+        },
+        {
+          "timestamp": "00:13",
+          "comment": "And that is all he had to say."
+        }
+      ],
+      "validationErrors": []
+    },
+    {
+      "model": "gemini-3.8-flash",
+      "video": "J---aiyznGQ",
+      "title": "Keyboard Cat! - THE ORIGINAL!",
+      "success": true,
+      "validJsonFirstTry": true,
+      "retried": false,
+      "seconds": 8.7316875,
+      "firstTextSeconds": 7.995040915999998,
+      "usage": {
+        "input": 4994,
+        "output": 127
+      },
+      "costUsd": 0.00422175,
+      "restarts": 0,
+      "comments": [
+        {
+          "timestamp": "00:19",
+          "comment": "Bro is feeling the music in his soul with that head roll"
+        },
+        {
+          "timestamp": "00:27",
+          "comment": "He's locked in and looking directly at the camera. A true professional."
+        },
+        {
+          "timestamp": "00:38",
+          "comment": "When the cat vocal harmonies kick in and take the song to another dimension"
+        }
+      ],
+      "validationErrors": []
+    },
+    {
+      "model": "gemini-3.5-flash-lite",
+      "video": "J---aiyznGQ",
+      "title": "Keyboard Cat! - THE ORIGINAL!",
+      "success": true,
+      "validJsonFirstTry": true,
+      "retried": false,
+      "seconds": 3.9668602089999987,
+      "firstTextSeconds": 3.736806791999996,
+      "usage": {
+        "input": 4994,
+        "output": 104
+      },
+      "costUsd": 0.0017582000000000001,
+      "restarts": 0,
+      "comments": [
+        {
+          "timestamp": "00:03",
+          "comment": "Bro thinks he's Mozart"
+        },
+        {
+          "timestamp": "00:19",
+          "comment": "Feeling the passion right here"
+        },
+        {
+          "timestamp": "00:37",
+          "comment": "The meows are sending me"
+        }
+      ],
+      "validationErrors": []
+    },
+    {
+      "model": "gemini-3.8-flash",
+      "video": "_OBlgSz8sSM",
+      "title": "Charlie bit my finger - again !",
+      "success": true,
+      "validJsonFirstTry": true,
+      "retried": false,
+      "seconds": 6.68746325,
+      "firstTextSeconds": 5.626616999999999,
+      "usage": {
+        "input": 5153,
+        "output": 130
+      },
+      "costUsd": 0.00435225,
+      "restarts": 0,
+      "comments": [
+        {
+          "timestamp": "00:16",
+          "comment": "He literally just told us Charlie bit him and then immediately stuck his finger right back in there."
+        },
+        {
+          "timestamp": "00:32",
+          "comment": "Charlie looking at him like 'and I will gladly do it again.'"
+        },
+        {
+          "timestamp": "00:41",
+          "comment": "The casual hand behind the head while recounting the trauma is legendary."
+        }
+      ],
+      "validationErrors": []
+    },
+    {
+      "model": "gemini-3.5-flash-lite",
+      "video": "_OBlgSz8sSM",
+      "title": "Charlie bit my finger - again !",
+      "success": true,
+      "validJsonFirstTry": true,
+      "retried": false,
+      "seconds": 4.468901916999996,
+      "firstTextSeconds": 4.276735207999998,
+      "usage": {
+        "input": 5153,
+        "output": 113
+      },
+      "costUsd": 0.0018283999999999998,
+      "restarts": 0,
+      "comments": [
+        {
+          "timestamp": "00:03",
+          "comment": "Bro is just minding his own business chewing his finger."
+        },
+        {
+          "timestamp": "00:23",
+          "comment": "The exact moment he regrets his entire life."
+        },
+        {
+          "timestamp": "00:43",
+          "comment": "Charlie is living his absolute best life."
+        }
+      ],
+      "validationErrors": []
+    },
+    {
+      "model": "gemini-3.8-flash",
+      "video": "dQw4w9WgXcQ",
+      "title": "Rick Astley - Never Gonna Give You Up (Official Video)",
+      "success": true,
+      "validJsonFirstTry": true,
+      "retried": false,
+      "seconds": 10.914727541999993,
+      "firstTextSeconds": 9.901911458999995,
+      "usage": {
+        "input": 19620,
+        "output": 139
+      },
+      "costUsd": 0.01523625,
+      "restarts": 0,
+      "comments": [
+        {
+          "timestamp": "01:42",
+          "comment": "The bartender casually doing a full backflip off the counter like it's part of the standard customer service training."
+        },
+        {
+          "timestamp": "02:06",
+          "comment": "Bro heard the beat drop and decided the chain link fence owed him money."
+        },
+        {
+          "timestamp": "02:45",
+          "comment": "Just walking home at night and accidentally stumbling across a ninja training arc under the bridge."
+        }
+      ],
+      "validationErrors": []
+    },
+    {
+      "model": "gemini-3.5-flash-lite",
+      "video": "dQw4w9WgXcQ",
+      "title": "Rick Astley - Never Gonna Give You Up (Official Video)",
+      "success": true,
+      "validJsonFirstTry": true,
+      "retried": false,
+      "seconds": 5.915973541,
+      "firstTextSeconds": 5.642824791000006,
+      "usage": {
+        "input": 19620,
+        "output": 124
+      },
+      "costUsd": 0.006196,
+      "restarts": 0,
+      "comments": [
+        {
+          "timestamp": "00:07",
+          "comment": "Bro is so happy he found the brick wall he always wanted"
+        },
+        {
+          "timestamp": "01:43",
+          "comment": "Bro just did a backflip over the bar like it's normal"
+        },
+        {
+          "timestamp": "02:07",
+          "comment": "Bro is auditioning for ninja warrior outside a random fence"
+        }
+      ],
+      "validationErrors": []
+    },
+    {
+      "model": "gemini-3.8-flash",
+      "video": "9bZkp7q19f0",
+      "title": "PSY - GANGNAM STYLE M/V",
+      "success": true,
+      "validJsonFirstTry": true,
+      "retried": false,
+      "seconds": 7.434153250000003,
+      "firstTextSeconds": 6.601083666999999,
+      "usage": {
+        "input": 23171,
+        "output": 133
+      },
+      "costUsd": 0.017877,
+      "restarts": 0,
+      "comments": [
+        {
+          "timestamp": "00:15",
+          "comment": "내가 꿈꾸는 럭셔리 휴가 현실판ㅋㅋㅋ"
+        },
+        {
+          "timestamp": "01:54",
+          "comment": "엘리베이터 문 열렸을 때 마주치면 바로 비명 지를 자신 있음"
+        },
+        {
+          "timestamp": "03:16",
+          "comment": "화장실에서 저러면 변기 뚫릴 듯ㅋㅋㅋㅋ"
+        }
+      ],
+      "validationErrors": []
+    },
+    {
+      "model": "gemini-3.5-flash-lite",
+      "video": "9bZkp7q19f0",
+      "title": "PSY - GANGNAM STYLE M/V",
+      "success": true,
+      "validJsonFirstTry": true,
+      "retried": false,
+      "seconds": 5.111737541999988,
+      "firstTextSeconds": 4.894606124999991,
+      "usage": {
+        "input": 23171,
+        "output": 109
+      },
+      "costUsd": 0.0072238,
+      "restarts": 0,
+      "comments": [
+        {
+          "timestamp": "00:17",
+          "comment": "Bro got startled by the beat drop"
+        },
+        {
+          "timestamp": "01:08",
+          "comment": "Cool guys don't look at explosions"
+        },
+        {
+          "timestamp": "04:07",
+          "comment": "The cartoon ending was the best part"
+        }
+      ],
+      "validationErrors": []
+    },
+    {
+      "model": "gemini-3.8-flash",
+      "video": "dMH0bHeiRNg",
+      "title": "Evolution of Dance",
+      "success": true,
+      "validJsonFirstTry": true,
+      "retried": false,
+      "seconds": 14.765690875,
+      "firstTextSeconds": 13.657458042000012,
+      "usage": {
+        "input": 31915,
+        "output": 135
+      },
+      "costUsd": 0.0244425,
+      "restarts": 0,
+      "comments": [
+        {
+          "timestamp": "02:22",
+          "comment": "Bro literally vanished into the shadow realm for five seconds just to commit to the bit"
+        },
+        {
+          "timestamp": "03:42",
+          "comment": "That dramatic pause had the entire venue holding its breath for Outkast"
+        },
+        {
+          "timestamp": "04:24",
+          "comment": "He risked it all for Sir Mix-A-Lot and landed directly behind the speaker 💀"
+        }
+      ],
+      "validationErrors": []
+    },
+    {
+      "model": "gemini-3.5-flash-lite",
+      "video": "dMH0bHeiRNg",
+      "title": "Evolution of Dance",
+      "success": true,
+      "validJsonFirstTry": true,
+      "retried": false,
+      "seconds": 4.778972875000007,
+      "firstTextSeconds": 4.519762290999992,
+      "usage": {
+        "input": 31915,
+        "output": 111
+      },
+      "costUsd": 0.009852,
+      "restarts": 0,
+      "comments": [
+        {
+          "timestamp": "02:23",
+          "comment": "Bro just faceplanted right into the shadow realm"
+        },
+        {
+          "timestamp": "04:54",
+          "comment": "He launched himself into orbit for that kick"
+        },
+        {
+          "timestamp": "05:58",
+          "comment": "Bro just clocked out and went home"
+        }
+      ],
+      "validationErrors": []
+    },
+    {
+      "model": "gemini-3.8-flash",
+      "video": "aqz-KE-bpKQ",
+      "title": "Big Buck Bunny - Official Blender Foundation Short Film",
+      "success": true,
+      "validJsonFirstTry": true,
+      "retried": false,
+      "seconds": 12.248325291999993,
+      "firstTextSeconds": 11.608527541999996,
+      "usage": {
+        "input": 58009,
+        "output": 126
+      },
+      "costUsd": 0.04397925,
+      "restarts": 0,
+      "comments": [
+        {
+          "timestamp": "04:36",
+          "comment": "Rambo training montage: 90% deadly booby traps, 10% jump rope cardio session."
+        },
+        {
+          "timestamp": "06:16",
+          "comment": "Bro got sent straight into low Earth orbit."
+        },
+        {
+          "timestamp": "08:08",
+          "comment": "Taking flying a kite to a whole personal level."
+        }
+      ],
+      "validationErrors": []
+    },
+    {
+      "model": "gemini-3.5-flash-lite",
+      "video": "aqz-KE-bpKQ",
+      "title": "Big Buck Bunny - Official Blender Foundation Short Film",
+      "success": true,
+      "validJsonFirstTry": true,
+      "retried": false,
+      "seconds": 10.659368166999979,
+      "firstTextSeconds": 10.338470833999978,
+      "usage": {
+        "input": 58009,
+        "output": 109
+      },
+      "costUsd": 0.017675200000000002,
+      "restarts": 0,
+      "comments": [
+        {
+          "timestamp": "00:24",
+          "comment": "Bro really just vanished from existence."
+        },
+        {
+          "timestamp": "01:28",
+          "comment": "Bro is playing 4D chess with fruit."
+        },
+        {
+          "timestamp": "08:08",
+          "comment": "Bro turned the squirrel into a kite."
+        }
+      ],
+      "validationErrors": []
+    }
+  ]
+}

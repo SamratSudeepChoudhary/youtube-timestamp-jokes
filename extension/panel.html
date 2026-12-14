@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Timestamp Jokes</title>
+  <link rel="stylesheet" href="panel.css">
+</head>
+<body>
+  <header>
+    <h1 id="title">Timestamp Jokes</h1>
+    <button id="toggle-settings" aria-expanded="false" aria-controls="settings">Settings</button>
+  </header>
+
+  <form id="settings" hidden>
+    <label for="key">Gemini API key</label>
+    <input id="key" type="password" autocomplete="off" spellcheck="false">
+    <p class="help">Kept in this browser and sent only to Google. Get a free one at
+      <a href="https://aistudio.google.com/apikey" target="_blank">Google AI Studio</a>.</p>
+    <label for="model">Model</label>
+    <select id="model"></select>
+    <button class="primary">Save</button>
+  </form>
+
+  <main>
+    <p id="status" role="status"></p>
+    <ol id="comments"></ol>
+    <button id="go" class="primary" hidden></button>
+    <details id="raw" hidden>
+      <summary>JSON reply</summary>
+      <p id="stats"></p>
+      <pre id="json"></pre>
+    </details>
+  </main>
+  <script type="module" src="panel.js"></script>
+</body>
+</html>

@@ -1,0 +1,11 @@
+{
+  "name": "youtube-timestamp-jokes",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20.12" },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "bench": "node bench/run.mjs"
+  }
+}
