@@ -4,7 +4,7 @@ A Chrome extension that watches the YouTube video you're on and writes 3 funny c
 
 It never posts anything. You copy the comment you like and post it yourself.
 
-**Demo video:** not recorded yet.
+**Demo video:** https://youtu.be/saW0xkY2YGE
 
 ## Results
 
